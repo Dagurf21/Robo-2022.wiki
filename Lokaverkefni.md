@@ -18,6 +18,7 @@
 ***
 ## 4. Breyta vélmenni þannig að hann geti leyst þrautina 
 Við Gerðum Vélmennið Fjórhjóla drifið, lengdum arm og einnig er það á lengri base núna á stærri dekkjum og með "Tank Steering". Einnig er dekk að aftan svo vélmennið detti ekki yfir sig
+![Mynd Af Robot](https://github.com/Dagurf21/Robo-2022/blob/main/Verkefni%205/MyndAfRobot.jpg?raw=true)
 ***
 ## 5. Gera sauðakóða
 ***
